@@ -1,3 +1,28 @@
+ROAD TO GI - V15
+Nouveautés V15 :
+- Journal des séances : chaque séance validée est datée. Onglet Suivi > « Régularité » : séances sur
+  7 jours, 30 jours, total, et semaines de suite avec au moins 5 séances.
+- Progression des charges : chaque série de force cochée (✓) enregistre sa charge et ses reps du
+  jour. Onglet Suivi > « Progression des charges » : choix de l'exercice, courbe de la meilleure
+  charge de chaque séance (touche un point pour le détail), record de charge, 1RM estimé (Epley) et
+  tableau de détail. Décocher une série la retire du journal. Le journal survit à « Repartir de zéro ».
+- Chrono des 8 km : dans les séances de course du jeudi du programme 4 (les seules à prévoir les 8 km),
+  note ton temps (mm:ss) : allure au km, km/h, écart avec la dernière fois, record. Courbe dans Suivi.
+- Export agenda : Profil > Calendrier > « Exporter (.ics) » ajoute les séances à venir (hors
+  repos) à l'agenda avec un rappel 30 min avant, à l'heure choisie. Un nouvel export met à jour les
+  mêmes séances (changement de date de début compris).
+- Sauvegarde fichier : « Enregistrer un fichier » / « Importer un fichier » (le copier-coller reste
+  disponible). L'appli demande au navigateur un stockage protégé et le dit dans Profil. Rappel sur
+  l'accueil si la dernière sauvegarde a plus de 2 semaines (ou s'il n'y en a pas après 3 séances).
+- Rappel Cooper sur l'accueil : le programme prévoit un test Cooper en semaine 1 de chaque programme ;
+  rappel quand le dernier date de plus de 4 semaines (« Plus tard » repousse de 4 semaines).
+- Mise à jour : un bandeau « Nouvelle version installée · Recharger » s'affiche quand une nouvelle
+  version prend le relais ; le numéro de version est affiché en bas du Profil.
+- Restauration plus robuste : une sauvegarde incomplète ou abîmée ne casse plus l'appli.
+- Tests automatiques (dossier tests/, lancés par GitHub Actions) : calendrier, repartir de zéro,
+  journal, 8 km, export agenda, sauvegarde et rappels. En local : npm install, npx playwright install
+  chromium, npm test.
+
 ROAD TO GI - V14
 Nouveautés V14 :
 - Calendrier libre (Profil > Calendrier de préparation) : le cycle de 16 semaines peut commencer

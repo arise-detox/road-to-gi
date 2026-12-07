@@ -1,0 +1,12 @@
+{
+  "name": "road-to-gi",
+  "private": true,
+  "version": "15.0.0",
+  "description": "ROAD TO GI : application d'entraînement (PWA statique). Seuls les tests ont des dépendances.",
+  "scripts": {
+    "test": "node --test tests/app.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
