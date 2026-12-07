@@ -1,4 +1,19 @@
-ROAD TO GI - V13
+ROAD TO GI - V14
+Nouveautés V14 :
+- Calendrier libre (Profil > Calendrier de préparation) : le cycle de 16 semaines peut commencer
+  n'importe quel jour, plus seulement un lundi. Le jour de début est la séance 1 (Functional 1),
+  puis les jours suivent le planning ; les jours affichés (Programme, Aujourd'hui, séance) sont
+  les vrais jours de la semaine avec leur date.
+- « Repartir de zéro demain » : remet le cycle au programme 1, semaine 1 dès demain, efface les
+  séances validées et les saisies du cycle (charges, reps, rounds) après confirmation. RM, poids,
+  Cooper, mesures, tests de reps et séances sauvegardées sont conservés ; l'ancien cycle est noté
+  dans l'historique.
+- Raccourcis : « Commencer aujourd'hui », « Lundi prochain », « Décaler de 1 jour » (jour manqué,
+  tout le planning glisse) et « Reprendre à un point précis » (aujourd'hui = séance 1 du programme
+  et de la semaine choisis, sans rien effacer).
+- Carte « Cycle de 16 semaines » (Aujourd'hui) : jour N sur 112, semaine N sur 16, séances validées
+  sur 96, dates de début et de fin. Avant le début, l'accueil indique « le cycle commence demain ».
+
 Nouveautés V13 :
 - Compteur de reps sur chaque série de force : un bouton « 📷 Compter · bip à N » dans chaque ligne de
   série (l'objectif N est le nombre de reps de la série ; « MAX » = sans objectif). La caméra compte
